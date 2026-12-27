@@ -1,7 +1,7 @@
 # Guessing Game
 
-## Date et heure d'exécution du makefile
-Sat, Dec 26, 2026 11:46:48 AM
+## Date et heure d'exécution
+Sun, Dec 27, 2026  7:14:13 PM
 
 ## Nombre de lignes de code dans guessinggame.sh
 31
